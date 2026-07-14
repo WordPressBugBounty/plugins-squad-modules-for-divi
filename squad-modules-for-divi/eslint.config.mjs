@@ -70,7 +70,7 @@ export default [
 					project: './tsconfig.json',
 				},
 				alias: {
-					map: [ [ '@', './src' ] ],
+					map: [ [ '@src', './src' ] ],
 					extensions: [ '.ts', '.tsx', '.js', '.jsx', '.json', '.css', '.scss' ],
 				},
 			},
@@ -153,7 +153,7 @@ export default [
 				pathGroups: [
 					{ pattern: '@wordpress/**', group: 'external', position: 'before' },
 					{ pattern: '@divi/**', group: 'external', position: 'before' },
-					{ pattern: '@/**', group: 'internal', position: 'after' },
+					{ pattern: '@src/**', group: 'internal', position: 'after' },
 				],
 				pathGroupsExcludedImportTypes: [ 'type' ],
 				'newlines-between': 'always',
@@ -189,9 +189,53 @@ export default [
 		},
 	},
 
+	// Test files: opt out of type-aware linting — they are not part of the build
+	// tsconfig, so the typed project service can't resolve them and reports a
+	// parsing error for every one.
+	{
+		files: [
+			'src/**/*.{test,spec}.{js,jsx,ts,tsx}',
+			'src/**/__tests__/**',
+			'src/**/test/**',
+		],
+		...tseslint.configs.disableTypeChecked,
+	},
+
+	// Test files: register the Jest globals (describe/it/expect/jest/beforeEach…)
+	// so they don't surface as spurious `no-undef` errors — the project lints all
+	// of ./src, including *.test.* files, and the Jest suite itself runs green.
+	{
+		files: [
+			'src/**/*.{test,spec}.{js,jsx,ts,tsx}',
+			'src/**/__tests__/**',
+			'src/**/test/**',
+		],
+		languageOptions: {
+			globals: {
+				...globals.jest,
+			},
+		},
+		// Test code doesn't need production-grade annotations.
+		rules: {
+			'@typescript-eslint/explicit-function-return-type': 'off',
+			'@typescript-eslint/explicit-member-accessibility': 'off',
+			'@typescript-eslint/no-unused-vars': 'off',
+			'@typescript-eslint/no-shadow': 'off',
+			'jsdoc/require-param-type': 'off',
+			'jsdoc/require-returns-type': 'off',
+		},
+	},
+
 	// JSX files opt out of type-aware linting (no TS program backing them).
 	{
 		files: [ 'src/**/*.jsx' ],
 		...tseslint.configs.disableTypeChecked,
+	},
+
+	// Disable Prettier everywhere — formatting is not enforced through ESLint.
+	{
+		rules: {
+			'prettier/prettier': 'off',
+		},
 	},
 ];
