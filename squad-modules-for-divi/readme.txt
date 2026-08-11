@@ -5,7 +5,7 @@ Tags: divi, divi 5, divi builder, divi modules, divi addons
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 4.5.0
+Stable tag: 4.6.0
 License: GPL-3.0-only
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
@@ -17,7 +17,7 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
 [View all modules →](https://squadmodules.com/modules?utm_campaign=wporg&utm_source=squadmoduleslite&utm_medium=textlink) | [Upgrade to Pro](https://squadmodules.com/pricing?utm_campaign=wporg&utm_source=squadmoduleslite&utm_medium=textlink)
 
-Trusted by Divi builders worldwide and actively maintained — with frequent security patches, new modules, and fast compatibility updates for new Divi releases. The v4.4.0 release completes Wave 3 of the free-module roadmap: Image Accordion, Step Flow, Text Effects, and Comparison List, taking the free library to 65 modules — more than any other free Divi pack.
+Trusted by Divi builders worldwide and actively maintained — with frequent security patches, new modules, and fast compatibility updates for new Divi releases. The free library now spans 65 modules — more than any other free Divi pack — and v4.5.0 is a quality release that repairs a long list of module settings that previously had no effect.
 
 **Why Squad Modules?**
 
@@ -213,8 +213,8 @@ Other free plugins by the same author, all on WordPress.org.
 
 == Frequently Asked Questions ==
 
-**What's new in 4.4.0?**
-Version 4.4.0 completes Wave 3 of the free-module roadmap with four new modules — Image Accordion, Step Flow, Text Effects, and Comparison List — each native in both the Divi 5 Visual Builder and the classic Divi 4 builder. The free library now has 65 modules. This release also extends the WPML translation config to cover every module's translatable strings. No migration is needed; existing pages keep working.
+**What's new in 4.5.0?**
+Version 4.5.0 is a quality release. It fixes a long list of controls that appeared to work but had no effect: Logo Grid and Logo Carousel settings (columns, gap, logo sizing, hover effects) never reached the front end in Divi 5, the Inline Content module produced no output at all in Divi 4, and heading-level controls in several modules changed the text size without changing the heading tag. Divi 4 parent modules also render nested child modules correctly again under the latest Divi. Some pages will look slightly different where a previously-dead control now applies — that is the fix. No migration is needed; existing pages keep working.
 
 **Is Squad Modules Lite free?**
 Yes, completely free with no feature limits on the 65 included modules. [Squad Modules Pro](https://squadmodules.com/pricing?utm_campaign=wporg&utm_source=squadmoduleslite&utm_medium=textlink) adds 30+ premium modules.
@@ -272,6 +272,9 @@ Free: [WordPress.org support forum](https://wordpress.org/support/plugin/squad-m
 8. Login Experience — fully branded wp-login.php replacement built with Divi modules (Login Form, Register Form, Lost Password, Reset Password).
 
 == Upgrade Notice ==
+= 4.6.0 =
+Feature release: Post Carousel now works in the classic Divi builder as well as the Divi 5 Visual Builder — it was previously Divi 5 only, which is why enabling it appeared to do nothing. Also fixes heading tags being silently changed when a Divi 4 layout is converted to Divi 5, and restores the uninstall cleanup, which had never actually shipped. No migration; existing pages keep working.
+
 = 4.5.0 =
 Quality release: fixes a long list of controls that looked like they worked but did nothing. Divi 5 modules now deliver their design CSS through Divi's own style pipeline, which also revives Logo Grid and Logo Carousel settings (columns, gap, logo sizing, hover effects) that had never applied on the front end. Divi 4 gets a working Inline Content module, correct heading-level controls, and many repaired settings. Some pages will look slightly different where a previously-dead control now takes effect — that is the fix. No migration required.
 
@@ -316,6 +319,26 @@ to WhatsApp, not your server.
 Terms: https://freemius.com/terms — Privacy: https://freemius.com/privacy
 
 == Changelog ==
+= 4.6.0 (09-08-2026) =
+
+**New:**
+- Post Carousel is now available in the classic Divi builder. It previously existed only for the Divi 5 Visual Builder, so enabling it in Divi 4 appeared to do nothing. It shares Post Grid's query and post elements, so every element type, icon and design option carries over.
+
+**Bug fixes:**
+- Converting a Divi 4 layout to Divi 5 silently changed heading tags: Business Hours became a `span`, Flip Box titles became `h3`, Flip Box subtitles became a `div`, and the Advanced Divider's text became a `span`. Those modules now expose the same heading-tag control in both builders, and a converted layout keeps the tag you chose.
+- The uninstall routine has never run for anyone: `uninstall.php` was excluded from the released package, so removing the plugin left its options, transients and custom table behind.
+- Modules that only work in one builder are now labelled, and the switch is disabled when your site cannot use them, instead of turning on with no visible effect.
+- Button settings on Flip Box and the nine form stylers exposed a stray control created by a mis-nested field definition.
+- The packager rewrote a date inside the changelog on every build.
+
+**Improvements:**
+- Builder detection now asks Divi directly whether Divi 5 is enabled, so sites that deliberately run the classic builder are treated correctly.
+- Accuracy pass over the bundled documentation: several files still described the previous release, and one told contributors to edit a generated file.
+
+**Internal:**
+- Coding standards now check the module code. A pattern intended to skip `node_modules` was also skipping every Divi module, leaving 189 of 327 PHP files unchecked; the 522 issues that surfaced are fixed, including two double-escaped values in the login and lost-password forms.
+- Divi modules can now be built inside the test suite, so field definitions are actually executed rather than only inspected. This immediately caught the button-field defect above.
+
 = 4.5.0 (08-08-2026) =
 
 **Bug fixes:**
@@ -415,7 +438,7 @@ Terms: https://freemius.com/terms — Privacy: https://freemius.com/privacy
 - The free module library grows to 54 modules — the largest of any free Divi pack — with 53 running in both Divi 5 and Divi 4 (Post Carousel remains Divi 5-only).
 - Extended WPML String Translation config for every new module's translatable attributes.
 
-= 4.1.1 (14-07-2026) =
+= 4.1.1 (19-06-2026) =
 
 **Security:**
 - Fixed XSS in Typing Text (D4) — `text_element_tag` prop was used as a raw HTML tag name without allowlist validation; `wp_kses_post()` on a plain string like `script` does not strip it.
