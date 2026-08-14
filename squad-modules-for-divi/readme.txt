@@ -5,7 +5,7 @@ Tags: divi, divi 5, divi builder, divi modules, divi addons
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 4.6.0
+Stable tag: 4.6.1
 License: GPL-3.0-only
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
@@ -13,18 +13,18 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
 == Description ==
 
-**Squad Modules Lite** is the most complete free Divi module pack built for **Divi 5**. It adds **65 free modules and 8 extensions** — all 65 run *natively* inside the Divi 5 Visual Builder (Block API), and 64 of them also run in the classic Divi 4 builder. Install once, build in either version — your existing pages keep working and new ones get the full Divi 5 experience.
+**Squad Modules Lite** is the most complete free Divi module pack built for **Divi 5**. It adds **65 free modules and 8 extensions** — all 65 run *natively* inside the Divi 5 Visual Builder (Block API), and all 65 also run in the classic Divi 4 builder. Install once, build in either version — your existing pages keep working and new ones get the full Divi 5 experience.
 
 [View all modules →](https://squadmodules.com/modules?utm_campaign=wporg&utm_source=squadmoduleslite&utm_medium=textlink) | [Upgrade to Pro](https://squadmodules.com/pricing?utm_campaign=wporg&utm_source=squadmoduleslite&utm_medium=textlink)
 
-Trusted by Divi builders worldwide and actively maintained — with frequent security patches, new modules, and fast compatibility updates for new Divi releases. The free library now spans 65 modules — more than any other free Divi pack — and v4.5.0 is a quality release that repairs a long list of module settings that previously had no effect.
+Trusted by Divi builders worldwide and actively maintained — with frequent security patches, new modules, and fast compatibility updates for new Divi releases. The free library now spans 65 modules — more than any other free Divi pack — and every one of them runs in both the Divi 5 Visual Builder and the classic Divi 4 builder.
 
 **Why Squad Modules?**
 
 - **Truly Divi 5 native — all 65 modules** — every single module is a first-class Block API citizen with full Visual Builder support, live preview, and design controls. Not a handful of modules, not "static modules only" — the entire library runs natively in Divi 5.
 - **The largest free module library** — 65 free modules across 6 categories, more than any other free Divi module pack, with no feature paywalls on the free set.
 - **Free where other packs charge** — Countdown Timer, Timeline, Data / Comparison Table, Charts, Floating Chat Button, Reading Progress Bar, Image Hotspots, Image Accordion, Step Flow, Text Effects, and Comparison List are Pro-only in most Divi add-ons. Squad ships all eleven free, with no paywall.
-- **Divi 4 supported, zero migration** — 64 of the 65 modules also run in the classic Divi 4 builder (Post Carousel is Divi 5-only). Pages built in Divi 4 stay in Divi 4; new Divi 5 pages use the native modules. No migration, no broken layouts, no conversion step.
+- **Divi 4 supported, zero migration** — all 65 modules also run in the classic Divi 4 builder. Pages built in Divi 4 stay in Divi 4; new Divi 5 pages use the native modules. No migration, no broken layouts, no conversion step.
 - **8 free extensions** — site-wide helpers that aren't modules: post duplication, Divi Library shortcodes, login-page branding, font/SVG/JSON uploads, and more.
 - **Per-module asset loading — zero bloat** — CSS and JavaScript load per module, only on the pages where a module is actually used. Disable a module and it adds **zero CSS and zero JavaScript** to your site. No single global bundle loaded on every page — Squad loads only what a page uses, so Core Web Vitals stay clean.
 - **Accessibility-minded** — interactive modules ship keyboard navigation, ARIA roles, and focus management (Advanced Tabs, Image Accordion, Image Hotspots, Before/After Slider, and more), so your layouts stay usable for keyboard and screen-reader visitors.
@@ -36,7 +36,7 @@ Trusted by Divi builders worldwide and actively maintained — with frequent sec
 - **More modules, no paywall** — most free Divi packs ship around 20 modules and gate the popular ones (countdown, charts, timeline, chat button) behind Pro. Squad ships **65 free**, with none of them paywalled.
 - **Every module native in Divi 5** — most packs advertise "Divi 5 support" for a subset of static modules. Squad runs **all 65 natively** in the Divi 5 Visual Builder via the Block API, with full live preview and design controls.
 - **Loads only what a page uses** — most packs load one global bundle on every page. Squad loads assets **per module, on demand**, so pages stay light.
-- **Divi 4 too, nothing to migrate** — 64 of 65 modules also run in the classic Divi 4 builder; existing pages keep working.
+- **Divi 4 too, nothing to migrate** — all 65 modules also run in the classic Divi 4 builder; existing pages keep working.
 
 **Switching from another pack?** Squad covers the most-used modules from popular free add-ons — team member, testimonial, pricing table, icon box, advanced tabs, flip box, before/after slider, dividers, typing text, gradient text, business hours, image carousel, Lottie, post grid, and the 9 form stylers — plus the modules those packs charge for: countdown timer, timeline, data/comparison table, charts, floating chat button, reading progress bar, image hotspots, image accordion, step flow, text effects, and comparison list.
 
@@ -84,7 +84,7 @@ Trusted by Divi builders worldwide and actively maintained — with frequent sec
 **Dynamic Content Modules (4)**
 
 - **Post Grid** — filterable blog post grid with 16 element types, ACF/custom fields, pagination, and AJAX load more.
-- **Post Carousel** — Swiper-powered post carousel with autoplay, loop, dots, arrows, and slide/fade/coverflow effects. *(Divi 5 only.)*
+- **Post Carousel** — Swiper-powered post carousel with autoplay, loop, dots, arrows, and slide/fade/coverflow effects.
 - **Author Box** — post author bio card with avatar, name, role, description, and social icons, in stacked or side-by-side layouts.
 - **Post Reading Time** — estimated reading time displayed on any post or page type.
 
@@ -235,7 +235,7 @@ Squad Modules installs alongside your current setup, so you can adopt its module
 Yes. Every module runs as a native Divi 5 Block API module with full Visual Builder support — live preview, design controls, and frontend output. Divi 4 builder support is also fully maintained.
 
 **Are all 65 modules available in both Divi 4 and Divi 5?**
-Almost. All 65 modules run natively in the Divi 5 Visual Builder. 64 of them also run in the classic Divi 4 builder — the only Divi 5-exclusive module is Post Carousel. Everything else behaves identically in both builders.
+Yes. All 65 modules run natively in the Divi 5 Visual Builder and all 65 also run in the classic Divi 4 builder. Post Carousel was the last Divi 5-exclusive module; it gained Divi 4 support in 4.6.0.
 
 **Do I need to migrate anything when switching from Divi 4 to Divi 5?**
 No. The same plugin handles both builders. Pages built in Divi 4 keep working in Divi 4; new pages built in Divi 5 use the native Divi 5 modules. Nothing to migrate or convert.
@@ -272,6 +272,9 @@ Free: [WordPress.org support forum](https://wordpress.org/support/plugin/squad-m
 8. Login Experience — fully branded wp-login.php replacement built with Divi modules (Login Form, Register Form, Lost Password, Reset Password).
 
 == Upgrade Notice ==
+= 4.6.1 =
+Fixes two modules that could fail outright: Hover Box errored instead of rendering in the classic builder, and the Gravity Forms styler could stop the Divi 5 builder from loading a form. Also fixes Post Grid crashing pages when another plugin hooked its filters, and post elements rendering twice when Post Grid and Post Carousel were both enabled.
+
 = 4.6.0 =
 Feature release: Post Carousel now works in the classic Divi builder as well as the Divi 5 Visual Builder — it was previously Divi 5 only, which is why enabling it appeared to do nothing. Also fixes heading tags being silently changed when a Divi 4 layout is converted to Divi 5, and restores the uninstall cleanup, which had never actually shipped. No migration; existing pages keep working.
 
@@ -319,6 +322,24 @@ to WhatsApp, not your server.
 Terms: https://freemius.com/terms — Privacy: https://freemius.com/privacy
 
 == Changelog ==
+= 4.6.1 (14-08-2026) =
+
+**Bug fixes:**
+- Hover Box produced a fatal error instead of rendering in the classic Divi builder. It referenced one of Divi's own classes without importing it, so PHP looked for that class inside the module's own namespace and stopped with "Class not found" as soon as the module tried to output its overlay styles, which happens on every render.
+- The Gravity Forms styler could stop the Divi 5 builder loading a form, showing "Oops! An Error Has Occurred. This content could not be displayed." It captured the form with an output buffer, and if Gravity Forms failed while producing the form the buffer was left open, so stray output reached the builder and it could not read the response. The form is now requested directly, the way the Divi 4 module has always done it.
+- Post Grid could take a page down. Its post-element filters passed the post object where the markup belonged, so any other plugin hooking them received the wrong type and crashed the page — WordPress's own text formatting was enough to trigger it. The filters now pass the markup, with the post alongside it as context.
+- With both Post Grid and Post Carousel enabled, every post element was rendered twice, once by each module. Each module now renders only its own output.
+
+**Improvements:**
+- The gallery image helper was duplicated once per builder; it is now a single shared class.
+- Documentation accuracy: several files still said Post Carousel was Divi 5 only and that 64 of the 65 modules ran in Divi 4. All 65 have run in both builders since 4.6.0.
+- Post Carousel was missing from the WPML configuration, so its attributes were invisible to translation tooling.
+
+**Internal:**
+- The code quality checks that had been switched off in CI are running again. PHP coding standards, static analysis and the PHP test suite were all disabled, so none of them had run against any change.
+- Style and script linting could not report problems without also rewriting files, because both commands had the fix flag built in. Each now has a separate check and fix command. Turning checking on surfaced 958 stylesheet problems and 320 script problems that had been passing silently; all of them are resolved, and several were rules configured to contradict each other rather than faults in the code.
+- Divi 4 preview components no longer nest conditional expressions several levels deep, and three of them declared their render method after private helpers. A shadowed variable and a stale module path in the type declarations are also fixed.
+
 = 4.6.0 (09-08-2026) =
 
 **New:**
